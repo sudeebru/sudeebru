@@ -1,0 +1,18 @@
+.ultra-canvas{display:none}.ultra-ready .ultra-canvas{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:1;opacity:calc(1 - var(--paper-full,0));pointer-events:none}.ultra-ready .film-world{visibility:hidden}.ultra-ready .film-copy{z-index:3}.ultra-ready .full-paper{z-index:5}.ultra-ready .film-top,.ultra-ready .film-footer{z-index:10}.ultra-ready .film-reveal{z-index:9}.ultra-ready .signature-light{display:none}@media(prefers-reduced-motion:reduce){.ultra-ready .ultra-canvas{display:none}.ultra-ready .film-world{visibility:visible}}
+#unbox.ultra-ready .signature-light{display:block;opacity:calc(.55 * (1 - var(--paper-full,0)));mix-blend-mode:screen}#unbox.ultra-ready .unbox-stage:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:radial-gradient(ellipse at center,transparent 50%,#10080566 100%);opacity:calc(1 - var(--paper-full,0))}#unbox .full-paper .manifest{background:radial-gradient(ellipse at 85% 15%,#fffdf8,#f2e9da);box-shadow:inset 0 0 0 1px #b89a71}#unbox .full-paper .manifest-main h2{letter-spacing:-.045em}
+
+/* Restore the approved signature and real blackout above the WebGL scene. */
+#unbox.ultra-ready .unbox-stage:after{background:#14110e;opacity:var(--blackout);z-index:7}
+#unbox .film-reveal{z-index:8;transform:none;color:#f7e8cb;gap:20px}
+#unbox .film-reveal b{font:400 clamp(80px,17vw,230px)/.8 Georgia,serif;letter-spacing:-.09em;background:none;color:#f7e8cb;-webkit-text-fill-color:#f7e8cb;text-shadow:none}
+#unbox .film-veil{z-index:9;background:#f7f3ec}
+#unbox .film-reveal span,#unbox .film-reveal small{font:11px Arial,sans-serif;letter-spacing:.3em}
+#unbox .cinema-matte{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:var(--shot,0);border-top:clamp(12px,4vh,48px) solid #120c09;border-bottom:clamp(12px,4vh,48px) solid #120c09;box-shadow:inset 0 0 100px #130b0733}
+#unbox .full-paper .manifest:after{content:'';position:absolute;inset:5%;border:1px solid #b89a7155;pointer-events:none}
+@media(max-width:700px){#unbox .film-reveal b{font-size:clamp(85px,26vw,160px)}#unbox .film-reveal small{font-size:9px;letter-spacing:.16em}}
+/* V12: composited fades, no blur on typography. */
+#unbox .film-reveal,#unbox .film-veil,#unbox .cinema-matte{will-change:opacity}
+#unbox .signature-light{will-change:transform,opacity}
+#unbox .film-reveal b{transform:none;filter:none}
+#unbox .signature-controls{visibility:visible;pointer-events:auto}
+#unbox .full-paper{contain:layout paint}
