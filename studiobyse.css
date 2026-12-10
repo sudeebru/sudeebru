@@ -38,3 +38,7 @@ body.premium,body.premium.newinner,body.premium main{background:var(--paper)!imp
 .premium .contact input,.premium .contact textarea{background:#fff9f8!important;color:var(--ink)!important;border-color:#d9c0c6!important}
 .premium .contact button,.premium .button{background:#93616e!important;color:#fff8f7!important;border-color:#93616e!important}
 .premium .premium-cursor{background:#f4e4e7;color:#62444c}.premium :focus-visible{outline-color:#95616f}
+
+@media(max-width:800px),(pointer:coarse){#nc-overlay .film-mark{transform:translate3d(0,0,0);transition:opacity .65s ease;will-change:opacity}#nc-overlay .film-mark.visible{transform:translate3d(0,0,0)}#nc-overlay .film-logo{filter:none;will-change:transform,opacity}#nc-overlay .film-mark.visible .film-logo{animation:mobile-studio-reveal 2.25s cubic-bezier(.2,.65,.25,1) both}#nc-overlay .film-status{z-index:8;top:auto;bottom:12%;right:50%;transform:translateX(50%);white-space:nowrap}#nc-overlay .film-status[hidden]{display:none!important}}
+@keyframes mobile-studio-reveal{0%{opacity:0;transform:translate3d(0,9px,0) scale(.94)}65%{opacity:1}100%{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@media(prefers-reduced-motion:reduce){#nc-overlay .film-mark.visible .film-logo{animation:none!important}}
