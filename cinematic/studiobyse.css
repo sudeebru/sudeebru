@@ -1,0 +1,44 @@
+ .premium .wordmark{display:flex;align-items:center;flex-shrink:0;padding:0;line-height:1}.studio-logo{display:block;width:100%;height:auto;object-fit:contain}.premium .wordmark .studio-logo{width:clamp(140px,15vw,210px)}.premium .newfoot b .studio-logo,.premium .footline .studio-logo{width:clamp(125px,15vw,190px)}.premium .navidentity{max-width:125px}.film-mark b{display:block;width:min(66vw,560px);aspect-ratio:166.45/43.99;padding:0!important;background:linear-gradient(110deg,#a16a76 0%,#f1dadd 38%,#fff4f3 49%,#d5a2ac 62%,#f1dadd 100%)!important;background-size:240% 100%!important;mask:url('assets/studiobyse.svg') center/contain no-repeat;-webkit-mask:url('assets/studiobyse.svg') center/contain no-repeat;filter:none}.film-mark.visible b{animation:studio-light 1.8s ease both!important}.film-mark small{color:#f1dadd!important}.film-mark i{background:#a16a76!important}@keyframes studio-light{from{background-position:100% 0}to{background-position:0 0}}@media(max-width:600px){.premium .wordmark .studio-logo{width:145px}.premium .navidentity{font-size:8px}.film-mark b{width:78vw}}@media(prefers-reduced-motion:reduce){.film-mark.visible b{animation:none!important}}
+/* Brand palette and direct, browser-safe opening logo */
+:root{--paper:#f2dadc;--ink:#4b0012;--gold:#965064;--line:#d9b0ba}
+body.premium{background:#f2dadc!important;color:#4b0012!important}
+.premium .newnav{background:#f2dadc!important;color:#4b0012!important}
+.premium .newnav nav a{color:#4b0012!important}.premium .newnav nav .contactlink{background:#4b0012!important;color:#f2dadc!important}
+.premium .newhero,.premium .herotag,.premium .newfoot,.premium .premium-footer{background:#350d19!important;color:#f2dadc!important}
+.premium .manifest{background:#4b0012!important;color:#f2dadc!important}
+.premium .manifest em,.premium .newfoot em,.premium .premium-footer em,.premium .herocopy em{color:#e9b7c2!important}
+.premium .workimage,.premium .vimage{background:#ead0d5!important}
+.premium .sectionhead,.premium .workmeta,.premium .premium-next{border-color:#d9b0ba!important}
+.premium .premium-cursor{background:#f2dadc;color:#4b0012}
+#nc-overlay .film-mark{z-index:4;transform:scale(.97);transition:opacity .8s ease,transform 1.5s ease}
+#nc-overlay .film-mark.visible{opacity:1;transform:scale(1)}
+#nc-overlay .film-logo{display:block;width:min(78vw,560px);height:auto;object-fit:contain;filter:drop-shadow(0 0 18px #e9b7c244)}
+#nc-overlay .film-mark.visible .film-logo{animation:studio-logo-reveal 1.65s ease both}
+#nc-overlay .film-skip{color:#f2dadc;background:#350d19;border-color:#a16a76}
+@keyframes studio-logo-reveal{0%{opacity:0;filter:brightness(.65) blur(4px)}45%{opacity:1;filter:brightness(1.22) blur(0)}100%{opacity:1;filter:brightness(1) drop-shadow(0 0 18px #e9b7c244)}}
+@media(prefers-reduced-motion:reduce){#nc-overlay .film-mark.visible .film-logo{animation:none}}
+
+/* Soft editorial palette — site content only, never the cinematic overlay. */
+:root{--paper:#faf3f2;--ink:#62444c;--gold:#95616f;--line:#e5d3d5;--accent:#a77581}
+body.premium,body.premium.newinner,body.premium main{background:var(--paper)!important;color:var(--ink)!important}
+.premium .newnav{background:#faf3f2!important;color:var(--ink)!important;border-color:var(--line)!important}
+.premium .newnav nav a{color:var(--ink)!important}.premium .newnav nav .contactlink{background:#93616e!important;color:#fff8f7!important;border-color:#93616e!important}
+.premium .newhero,.premium .herotag,.premium .manifest,.premium .newfoot,.premium .premium-footer{background:#ead6d9!important;color:#62444c!important}
+.premium .heroimage{background:#e4ced2!important}.premium .herocopy p,.premium .herotag,.premium .manifest p{color:#694b53!important}
+.premium .herocopy em,.premium .manifest em,.premium .newfoot em,.premium .premium-footer em{color:#895665!important}
+.premium .newfoot .studio-logo,.premium .premium-footer .studio-logo{filter:brightness(0) saturate(100%) invert(28%) sepia(15%) saturate(1100%) hue-rotate(295deg) brightness(91%) contrast(87%)}
+.premium .newfoot>div,.premium .premium-footer .footline,.premium .services>a,.premium .roundlink{border-color:#cdb2b8!important}
+.premium .workimage,.premium .vimage{background:#f0e3e4!important}
+.premium .intro,.premium .caseintro,.premium .split,.premium .casebody,.premium .vworks{background:transparent!important;color:var(--ink)!important}
+.premium .intro h1,.premium .caseintro h1,.premium .section h2,.premium .casebody h2,.premium .vworkshead h2,.premium .vmeta h2{color:var(--ink)!important}
+.premium .intro p,.premium .caseintro p,.premium .topline,.premium .workmeta p,.premium .workmeta>span:first-child{color:#785b63!important}
+.premium .flipgrid .flipfront{background:#f3e5e7!important;color:#62444c!important;border-color:var(--line)!important}
+.premium .flipgrid .flipback{background:#e5cdd2!important;color:#62444c!important;border-color:#cdb2b8!important}
+.premium .flipgrid .flipback strong,.premium .flipgrid .flipback .service-description,.premium .flipgrid .flipcue,.premium .flipgrid .flipback .service-index,.premium .flipgrid .flipfront p{color:#62444c!important;border-color:#cdb2b8!important}
+.premium .contact input,.premium .contact textarea{background:#fff9f8!important;color:var(--ink)!important;border-color:#d9c0c6!important}
+.premium .contact button,.premium .button{background:#93616e!important;color:#fff8f7!important;border-color:#93616e!important}
+.premium .premium-cursor{background:#f4e4e7;color:#62444c}.premium :focus-visible{outline-color:#95616f}
+
+@media(max-width:800px),(pointer:coarse){#nc-overlay .film-mark{transform:translate3d(0,0,0);transition:opacity .65s ease;will-change:opacity}#nc-overlay .film-mark.visible{transform:translate3d(0,0,0)}#nc-overlay .film-logo{filter:none;will-change:transform,opacity}#nc-overlay .film-mark.visible .film-logo{animation:mobile-studio-reveal 2.25s cubic-bezier(.2,.65,.25,1) both}#nc-overlay .film-status{z-index:8;top:auto;bottom:12%;right:50%;transform:translateX(50%);white-space:nowrap}#nc-overlay .film-status[hidden]{display:none!important}}
+@keyframes mobile-studio-reveal{0%{opacity:0;transform:translate3d(0,9px,0) scale(.94)}65%{opacity:1}100%{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@media(prefers-reduced-motion:reduce){#nc-overlay .film-mark.visible .film-logo{animation:none!important}}
